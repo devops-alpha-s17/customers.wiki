@@ -4,8 +4,7 @@ NAMING & CODING STANDARDS:
 
 2. Function/variable names in Python: use lowercases with underscores. Do NOT use camelcase. Good: add_age(), Bad: addAge()
 
-3. Proper comments: Please provide at least one line of comment to describe the input, output and processing of each  
-   function
+3. Proper comments: Please provide at least one line of comment to describe the input, output and processing of each   function
 
 4. Please create branches for every change; you can club similar or related changes to the same branch.
 
