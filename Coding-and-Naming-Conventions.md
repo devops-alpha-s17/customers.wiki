@@ -1,7 +1,4 @@
-Naming & Coding Standards, because we need consistency and readability. (Based on Professor's recommendations)
-Please be mindful of the following rules while writing the code and during the commits and pushes:
-
-NAMING STANDARDS:
+NAMING & CODING STANDARDS:
 
 1. Proper indentation: 4 spaces, per indent
 
